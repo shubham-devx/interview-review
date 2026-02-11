@@ -1,7 +1,11 @@
 streamlit
-opencv-python-headless
 pandas
-numpy
 textblob
 matplotlib
 reportlab
+openai
+pypdf
+streamlit-webrtc
+av
+opencv-python-headless
+numpy
